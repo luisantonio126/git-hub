@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM Barbearia | Corte, Barba e Estilo</title>
+  <meta name="description" content="DM Barbearia — cortes masculinos, barba e acabamento com estilo. Agende seu horário.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__mark">DM</span>
+        <span class="logo__text">Barbearia</span>
+      </a>
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="btn btn--small">Agendar</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Tradição • Estilo • Atitude</p>
+        <h1>Seu estilo,<br><span class="highlight">nossa arte.</span></h1>
+        <p class="hero__text">
+          Na DM Barbearia cada corte é feito com cuidado, técnica e aquele acabamento
+          que faz a diferença. Chegue, sente na cadeira e saia com outra presença.
+        </p>
+        <div class="hero__actions">
+          <a href="#contato" class="btn">Agende seu horário</a>
+          <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="img/logo.jpg" alt="Logotipo da DM Barbearia com poste de barbeiro, tesouras e navalhas">
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <p class="eyebrow">O que fazemos</p>
+      <h2 class="section__title">Nossos serviços</h2>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">✂</span>
+          <h3>Corte</h3>
+          <p>Clássico, social, degradê ou na tesoura — do jeito que combina com você.</p>
+          <span class="card__price">R$ 30</span>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">🪒</span>
+          <h3>Barba</h3>
+          <p>Modelagem, navalha e toalha quente para uma barba alinhada e confortável.</p>
+          <span class="card__price">R$ 25</span>
+        </article>
+        <article class="card card--featured">
+          <span class="card__tag">Mais pedido</span>
+          <span class="card__icon" aria-hidden="true">★</span>
+          <h3>Corte + Barba</h3>
+          <p>O combo completo para sair renovado, com acabamento caprichado.</p>
+          <span class="card__price">R$ 50</span>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">✦</span>
+          <h3>Sobrancelha &amp; Pigmentação</h3>
+          <p>Detalhes que valorizam o visual: limpeza de sobrancelha e pigmentação.</p>
+          <span class="card__price">a partir de R$ 15</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="section section--dark" id="sobre">
+    <div class="container about">
+      <div class="about__image">
+        <img src="img/fachada.jpg" alt="Fachada da DM Barbearia com letreiro iluminado em amarelo">
+      </div>
+      <div class="about__content">
+        <p class="eyebrow">Sobre nós</p>
+        <h2 class="section__title">Um espaço feito pra você</h2>
+        <p>
+          A DM Barbearia nasceu da paixão pelo ofício de barbeiro. Nosso espaço foi pensado
+          para que você se sinta em casa: ambiente climatizado, boa música, conversa boa
+          e profissionais que entendem do assunto.
+        </p>
+        <ul class="features">
+          <li>Profissionais experientes</li>
+          <li>Ambiente confortável e climatizado</li>
+          <li>Produtos de qualidade</li>
+          <li>Atendimento com hora marcada</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chamada / Contato -->
+  <section class="section cta" id="contato">
+    <div class="container cta__inner">
+      <p class="eyebrow">Bora dar um trato no visual?</p>
+      <h2 class="section__title">Agende seu horário</h2>
+      <p class="cta__text">Fale com a gente pelo WhatsApp e garanta seu lugar na cadeira.</p>
+      <!-- Troque o número abaixo pelo WhatsApp da barbearia (formato 55 + DDD + número) -->
+      <a href="https://wa.me/5500000000000" class="btn btn--big" target="_blank" rel="noopener">
+        Chamar no WhatsApp
+      </a>
+
+      <div class="info">
+        <div class="info__item">
+          <h3>Horário</h3>
+          <p>Seg a Sex: 9h às 20h<br>Sábado: 8h às 18h</p>
+        </div>
+        <div class="info__item">
+          <h3>Endereço</h3>
+          <p>Rua Exemplo, 123<br>Centro — Sua Cidade</p>
+        </div>
+        <div class="info__item">
+          <h3>Redes</h3>
+          <p><a href="https://instagram.com/" target="_blank" rel="noopener">@dmbarbearia</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 DM Barbearia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
